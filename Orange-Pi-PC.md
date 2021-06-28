@@ -37,8 +37,9 @@ Eğer ilk defa gömülü sistemle ilgileniyorsanız masaüstü uygulamasını ku
 İndirmiş ve kurmuş olduğumuz imaj dosyasın masaüstü kurulu olarak gelmiyor. Kurulum yapmak için ;
 
 Terminal ekranında « sudo armbian-config » komutunu kullanarak >System>Desktop yolunu izleyerek kolaylıkla kurulum yapabiliriz.
+![](https://twitter.com/Nuross_/status/1409482012860338178/photo/1)
 
-![](file:///E:/masa%C3%BCst%C3%BC/G%C3%B6m%C3%BCl%C3%BC%20sistemler%20ve%20Mobil%20uygulamalar/Resim1.png)
+
 
 
 
