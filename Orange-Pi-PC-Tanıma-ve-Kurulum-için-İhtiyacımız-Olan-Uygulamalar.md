@@ -38,11 +38,10 @@ Eğer ilk defa gömülü sistemle ilgileniyorsanız masaüstü uygulamasını ku
 
 Terminal ekranında « sudo armbian-config » komutunu kullanarak >System>Desktop yolunu izleyerek kolaylıkla kurulum yapabiliriz.
 
-![](https://twitter.com/Nuross_/status/1409482012860338178/photo/1)
-hgg
+![](https://pbs.twimg.com/media/E498agLWEAMZVoH?format=png&name=small)
 
 
-
+Aynı zamanda masaüstüne erişim sağlamak için yukarıdaki programlardan farklı olarak AnyDesk veya Uzaktan Masaüstü Bağlantı uygulamalarıda kullanılabilir.
 
 
 
