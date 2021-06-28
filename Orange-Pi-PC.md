@@ -4,7 +4,7 @@ Projemizde MIT App İnvertor üzerinden bir mobil uygulama oluşturup 220 V ile 
 
 Bu kısımda OrangePi PC+ 'ı aldığınız andan itibaren neler yapmanız gerektiğini bulabileceksiniz.
 
- ** 1.  ORANGE Pİ PC+ TANIMA**
+ **1.  ORANGE Pİ PC+ TANIMA**
 
 ![](http://www.orangepi.org/orangepipcplus/orangepipcplus.jpg)
 
@@ -12,7 +12,7 @@ Bu kısımda OrangePi PC+ 'ı aldığınız andan itibaren neler yapmanız gerek
 
 Orangepi PC+ Kendi gömülü SD cardı (Embedded Multimedia Card) mevcut ve içerisinde Android işletim sistemiyle geliyor. Fakat ben kendi projemde işletim sistemi olarak ARMBİAN Buster kullandım. 
 
- **2.  İşletim siteminin Yüklenmesi **
+ **2.  İşletim siteminin Yüklenmesi**
 
 İşletim sisteminde değişiklik yapacağımız için SD carda ihtiyacımız olacak.
 
