@@ -12,7 +12,7 @@ Bu kısımda OrangePi PC+ 'ı aldığınız andan itibaren neler yapmanız gerek
 
 Orangepi PC+ Kendi gömülü SD cardı (Embedded Multimedia Card) mevcut ve içerisinde Android işletim sistemiyle geliyor. Fakat ben kendi projemde işletim sistemi olarak ARMBİAN Buster kullandım. 
 
- **2.  İşletim siteminin Yüklenmesi**
+ **2.  İşletim sisteminin Yüklenmesi**
 
 İşletim sisteminde değişiklik yapacağımız için SD carda ihtiyacımız olacak.
 
@@ -27,6 +27,18 @@ Orangepi PC+ Kendi gömülü SD cardı (Embedded Multimedia Card) mevcut ve içe
 ![](http://orangepi.com.tr/doc/doc-img-box/orangepi_baslagic/putty.PNG)
 * **VNC Viewer:** Uzaktan masaüstü bağlantısı için kullandığımız program.
 ![](http://orangepi.com.tr/doc/doc-img-box/orangepi_baslagic/vnc.PNG)
+
+  Bu programları edindikten sonra işletim sistemini indirmeliyiz bunun için http://orangepi.com.tr/doc/orange_pi_armbian_server_kurulum.html internet sitesinden yardım alabilir ve imaj dosyasını indirebilirsiniz.Ayrıca seçeceğiniz farklı işletim sistemlerininde kurulum ve açılış aşamaları ayrıntılı şekilde anlatılmıştır.  
+
+**3.Armbian işletim sisteminde Masaüstü ekleme**
+
+Eğer ilk defa gömülü sistemle ilgileniyorsanız masaüstü uygulamasını kullanmanız size çok kolaylık sağlayacaktır. Performans açısından terminal üzerinden işlemlerinizi tamamlamanızı tavsiye ederim.
+
+İndirmiş ve kurmuş olduğumuz imaj dosyasın masaüstü kurulu olarak gelmiyor. Kurulum yapmak için ;
+
+Terminal ekranında « sudo armbian-config » komutunu kullanarak >System>Desktop yolunu izleyerek kolaylıkla kurulum yapabiliriz.
+
+![](file:///E:/masa%C3%BCst%C3%BC/G%C3%B6m%C3%BCl%C3%BC%20sistemler%20ve%20Mobil%20uygulamalar/Resim1.png)
 
 
 
