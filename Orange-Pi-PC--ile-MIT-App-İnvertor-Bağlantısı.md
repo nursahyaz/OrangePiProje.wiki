@@ -5,9 +5,13 @@ https://appinventor.mit.edu/ internet sitesinden erişim sağlayabilirsiniz. Cre
 MIT App İnvertor 2 Önemli alandan oluşuyor. 
 
 **1. DESİGNER**
-  Uygulamanın öncelikle telefonumuzda göreceğimiz ara yüzünü oluşturuyoruz. Sol tarafta bulunan yazı, buton, arkaplan, fotoğraf, clickcontrol gibi birçok seçenekten uygulamamıza yönelik olarak istediğimiz seçimi yapabiliyoruz. 
+  Uygulamanın öncelikle telefonumuzda göreceğimiz ara yüzünü oluşturuyoruz. Sol tarafta bulunan yazı, buton, arkaplan, fotoğraf, clickcontrol gibi birçok seçenekten uygulamamıza yönelik olarak istediğimiz seçimi yapabiliyoruz. Bu kısımda dikkat etmemiz gereken kısım sol tarafta bulunan connectivity bölümünden web butonunu ekrana eklememiz gerekiyor. 
+![](https://pbs.twimg.com/media/E5CIUK8XEAQaEfT?format=jpg&name=360x360)
 
-FOTO KOY
 
 2. BLOKLAR
-  Uygulamanın bu bölümü asıl orange pi de yazdığımız kodumuzun Bağlantısını yapacak olan bölümdür. Kodumuzda HTTP Server sınıfı oluşturmuştuk bu sebeple MIT için 
+  Uygulamanın bu bölümü asıl orange pi de yazdığımız kodumuzun Bağlantısını yapacak olan bölümdür. Kodumuzda HTTP Server sınıfı oluşturmuştuk bu sebeple MIT için designer bölümünde web kısmını eklemiştik. Şimdi bloklar bölümünde uygulama için yazmış olduğumuz kodları uygulamaya bağlıyoruz. Yani seçtiğimiz butonların tıklandığı zaman ne yapması gerektiğinin temelini oluşturuyoruz. sol tarafta bulunan bağlantı bölümlerinde blokları ekleyebilirsiniz.
+
+![](https://pbs.twimg.com/media/E5CsJDdWUAkNe8U?format=jpg&name=large)
+
+
