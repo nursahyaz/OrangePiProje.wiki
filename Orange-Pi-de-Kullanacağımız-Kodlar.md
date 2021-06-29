@@ -26,3 +26,31 @@ Ben pin olarak 37 numaralı pini yani PA20 yi kullandım siz istediğiniz pini s
 
 ![](https://pbs.twimg.com/media/E5CyBB2XMAA_Ic6?format=png&name=900x900)
 
+Kodun Bölümünde açılacak olan sayfanın tasarımını ve cevap olarak belirlemiş olduğumuz Request değişkenini tanımlıyoruz.
+Oluşturduğumuz Requestten geri alacağımız bildirime göre gpio pinimizin açık veya kapalı olacağının kodunu yazıyoruz.  
+
+![](https://pbs.twimg.com/media/E5CzkuqWYAEZcwJ?format=jpg&name=small)
+
+Kodumuzun bu bölümünde Orange Pi nin bağlı olduğu internetteki IP adresini ve portunu yazıyoruz.
+
+![](https://pbs.twimg.com/media/E5C0K_uWYAoYRab?format=jpg&name=small)
+
+Try: except kalıbı kodumuzda herhangi bir sıkıntı olduğunda ve ya kodu kapatmak istediğimizde kesme yapabilmek için kullandığımız yapıdır. 
+
+CTRL+C tuşuyla koddan çıkabiliriz. 
+
+Kodumuzu terminalde Yönetici olarak başlatıp uygulamamıza giriş yapıyoruz.
+
+![](https://pbs.twimg.com/media/E5C01KpWEAYRCSC?format=jpg&name=small)
+
+Kodumuz hazır artık uygulamadan kontrol edilebilir durumda ampülülün bağlantısını yaptıktan sonra çalıştırmaya başlayabiliriz. 
+
+
+
+
+
+
+
+
+
+
