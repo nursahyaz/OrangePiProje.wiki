@@ -18,9 +18,11 @@ Son satırda http server kodlarını tanıyabilmemiz için http Server kütüpha
 
 3. satırda bulunan kodda pinlerimizi port üzerinden okuyacağımızı bildiriyoruz. 
 
-![](blob:https://twitter.com/6a07cf29-5aa3-41ee-98cc-c4565ca80fb2)
+![](https://pbs.twimg.com/media/E5Cxu6LWUAAyQWT?format=jpg&name=small)
 
 Kodumuzun bu bölümünde seçtiğimiz pini bir değişgene atıyoruz ve bu değişkeni çıkış olarak ayarlıyoruz. 
 
+Ben pin olarak 37 numaralı pini yani PA20 yi kullandım siz istediğiniz pini seçebilirsiniz. Aşağıdaki görselde Oarnge Pi PC+ ın pin tanımlamaları yapılmıştır. 
 
+![](https://pbs.twimg.com/media/E5CyBB2XMAA_Ic6?format=png&name=900x900)
 
