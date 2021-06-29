@@ -4,7 +4,9 @@ Bu projede kodlar PYTHON diliyle yazılmış ve python 3 versiyonu kullanılmı�
 
 http://easycoding.tn/ep/demos/code/ bu sitede Rasperry Pi entegrasyonlu Python kodlarını bloklar yardımıyla çok daha rahat bir şekilde oluşturabilirsiniz. 
 
-Tabiki burada unutmamamız gereken bizim gömülü sistemimiz ORANGE Pİ olduğu için oluşturduğumuz kodlar üzerinde kendi Orange pi modelimize uygun değişiklikler yapmamız gerekiyor. 
+Tabiki burada unutmamamız gereken bizim gömülü sistemimiz ORANGE Pİ olduğu için oluşturduğumuz kodlar üzerinde kendi Orange pi modelimize uygun değişiklikler yapmamız gerekiyor. Bu Kodları orange pi de Kaydedebilmek için Orangepi ye IDLE arayüzünü yüklemeyi unutmayınız. Bunun için gerekli kodlar aşağıdadır. 
+
+FOTO KOY
 
 ![](https://pbs.twimg.com/media/E5CwJWMXwAEp3IX?format=jpg&name=large)
 
