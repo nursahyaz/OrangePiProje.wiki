@@ -15,3 +15,10 @@ MIT App İnvertor 2 Önemli alandan oluşuyor.
 ![](https://pbs.twimg.com/media/E5CsJDdWUAkNe8U?format=jpg&name=large)
 
 
+Her şeyi bağladıktan sonra artık telefonda uygulamayı görebiliriz. Bunun için öncelikle telefonumuza MIT AI2 Companion uygulamasını indirmeliyiz (telefonunuzun app mağazalarında mevcut) indirip açtıktan sonra aşağıda görünen kısımda AI companion kısmına tıklayarak karşımıza çıkacak olan QR code veya normal kodu telefonda istenen yere yazıyoruz/okutuyoruz. Mobil uygulamamız hazır !!
+
+![](https://pbs.twimg.com/media/E5CtPi-XMAIp2Ff?format=jpg&name=small)
+
+
+![](https://pbs.twimg.com/media/E5CuUyXXwAMd7lJ?format=jpg&name=900x900)
+
