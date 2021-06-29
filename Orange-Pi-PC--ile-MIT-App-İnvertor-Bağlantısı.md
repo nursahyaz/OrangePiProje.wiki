@@ -9,7 +9,7 @@ MIT App İnvertor 2 Önemli alandan oluşuyor.
 ![](https://pbs.twimg.com/media/E5CIUK8XEAQaEfT?format=jpg&name=360x360)
 
 
-2. BLOKLAR
+**2. BLOKLAR**
   Uygulamanın bu bölümü asıl orange pi de yazdığımız kodumuzun Bağlantısını yapacak olan bölümdür. Kodumuzda HTTP Server sınıfı oluşturmuştuk bu sebeple MIT için designer bölümünde web kısmını eklemiştik. Şimdi bloklar bölümünde uygulama için yazmış olduğumuz kodları uygulamaya bağlıyoruz. Yani seçtiğimiz butonların tıklandığı zaman ne yapması gerektiğinin temelini oluşturuyoruz. sol tarafta bulunan bağlantı bölümlerinde blokları ekleyebilirsiniz.
 
 ![](https://pbs.twimg.com/media/E5CsJDdWUAkNe8U?format=jpg&name=large)
